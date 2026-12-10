@@ -108,7 +108,8 @@
 <br/><br/>
 
 <!-- Contribution Activity Graph -->
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=boobesh3112&theme=react-dark&bg_color=0A192F&color=06B6D4&line=6366F1&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+<img width="95%" src="https://fabianocouto-activity-graph.vercel.app/graph?username=boobesh3112&theme=react-dark&bg_color=0A192F&color=06B6D4&line=6366F1&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+
 
 </div>
 
@@ -118,7 +119,8 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=boobesh3112&theme=radical&no-frame=false&no-bg=false&margin-w=6&column=7" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy-fork-two.vercel.app/?username=boobesh3112&theme=radical&no-frame=false&no-bg=false&margin-w=6&column=7" alt="GitHub Trophies" />
+
 
 <br/><br/>
 
