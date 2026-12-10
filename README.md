@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:6366F1,100:06B6D4&height=200&section=header&text=Hi%2C%20I'm%20Boobesh%20👋🏻&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20DS%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Prompt%20Engineer&descAlignY=63&descSize=18" alt="Boobesh Profile Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:6366F1,100:06B6D4&height=200&section=header&text=Hi%2C%20I'm%20Boobesh%20👋🏻&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20and%20DS%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Prompt%20Engineer&descAlignY=63&descSize=18" alt="Boobesh Profile Banner" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/boobesh3112">
