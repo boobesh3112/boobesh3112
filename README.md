@@ -37,13 +37,8 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborations-6366F1?style=flat-square&logo=github&logoColor=white" alt="Open to Collaborations" />
 </p>
 
-<!-- Neon / Cyan Wave Divider -->
-<img width="100%" src="https://waveify.onrender.com/api/wave?color=%2306B6D4&height=65&width=1200&speed=4&amplitude=20&frequency=2" alt="Cyan Wave Divider" />
-
-<!-- Indigo Wave Divider -->
-<img width="100%" src="https://waveify.onrender.com/api/wave?color=%236366F1&height=65&width=1200&speed=3&amplitude=22&frequency=2" alt="Indigo Wave Divider" />
-
-
+<!-- 4. Self-Hosted Animated Neon Wave Divider -->
+<img width="100%" src="./assets/neon-wave.svg" alt="Neon Wave Divider" />
 
 </div>
 
@@ -66,15 +61,15 @@
       </ul>
     </td>
     <td width="45%" align="center" valign="middle">
-      <!-- 5. Waveify: Animated Terminal Simulation -->
-      <img width="100%" src="https://waveify.up.railway.app/api/terminal?theme=dracula&commands=whoami,cat%20stack.json,npm%20run%20dev" alt="Animated Developer Terminal" />
+      <!-- 5. Self-Hosted Animated Developer Terminal -->
+      <img width="100%" src="./assets/dev-terminal.svg" alt="Animated Developer Terminal" />
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <!-- 6. Waveify: Animated Gradient Wave Divider -->
-  <img width="100%" src="https://waveify.up.railway.app/api/wave/gradient?color=%236366F1&amplitude=22&frequency=2" alt="Gradient Wave Divider" />
+  <!-- 6. Self-Hosted Animated Gradient Wave Divider -->
+  <img width="100%" src="./assets/gradient-wave.svg" alt="Gradient Wave Divider" />
 </div>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" align="absmiddle" /> Featured Work
@@ -151,7 +146,7 @@
   <img src="https://streak-stats.demolab.com/?user=boobesh3112&background=0D1117&border=1E293B&ring=06B6D4&fire=6366F1&currStreakLabel=06B6D4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
 </p>
 
-<!-- 10. Animated Contribution Snake (Uncomment after adding the GitHub Action below) -->
+<!-- 10. Animated Contribution Snake (Uncomment after setting up the snake workflow) -->
 <!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
@@ -176,7 +171,7 @@
 
 <br />
 
-<!-- 12. Waveify: Closing Wave + Animated Handshake -->
+<!-- 12. Closing Note -->
 <p>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="26" height="26" align="absmiddle" />
   <em> Thanks for visiting! Always excited to build something meaningful together.</em>
