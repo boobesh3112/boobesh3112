@@ -1,0 +1,47 @@
+<svg viewBox="0 0 840 210" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="208" rx="14" fill="#0D1117" stroke="#1E293B" stroke-width="1.5" />
+  <text x="28" y="34" class="mono" font-size="12" font-weight="700" fill="#06B6D4" letter-spacing="1.4">ENGINEERING FOCUS MATRIX</text>
+
+  
+  <text x="28" y="70" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Full-Stack Web (React • TypeScript • Vite)</text>
+  <text x="394" y="70" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">92%</text>
+  <rect x="28" y="80" width="366" height="8" rx="4" fill="#1E293B" />
+  <rect x="28" y="80" width="0" height="8" rx="4" fill="url(#barGrad)">
+    <animate attributeName="width" from="0" to="337" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
+  </rect>
+
+  
+  <text x="446" y="70" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">UI/UX, Glassmorphism &amp; Prompt Engineering</text>
+  <text x="812" y="70" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">94%</text>
+  <rect x="446" y="80" width="366" height="8" rx="4" fill="#1E293B" />
+  <rect x="446" y="80" width="0" height="8" rx="4" fill="url(#barGrad)">
+    <animate attributeName="width" from="0" to="344" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
+  </rect>
+
+  
+  <text x="28" y="142" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">AI &amp; Data Science (Python • ML • Visualization)</text>
+  <text x="394" y="142" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">88%</text>
+  <rect x="28" y="152" width="366" height="8" rx="4" fill="#1E293B" />
+  <rect x="28" y="152" width="0" height="8" rx="4" fill="url(#barGrad)">
+    <animate attributeName="width" from="0" to="322" dur="1.3s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
+  </rect>
+
+  
+  <text x="446" y="142" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Mobile Apps, PWAs &amp; Embedded IoT</text>
+  <text x="812" y="142" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">86%</text>
+  <rect x="446" y="152" width="366" height="8" rx="4" fill="#1E293B" />
+  <rect x="446" y="152" width="0" height="8" rx="4" fill="url(#barGrad)">
+    <animate attributeName="width" from="0" to="315" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
+  </rect>
+</svg>

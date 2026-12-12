@@ -1,0 +1,30 @@
+<svg viewBox="0 0 840 72" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.7" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="70" rx="14" fill="#0D1117" stroke="url(#borderGlow)" stroke-width="1.5" />
+
+  
+  <circle cx="36" cy="36" r="6" fill="none" stroke="#06B6D4" stroke-width="2">
+    <animate attributeName="r" from="6" to="18" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" from="0.9" to="0" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="36" cy="36" r="5" fill="#06B6D4" />
+
+  
+  <text x="62" y="28" class="mono" font-size="11" font-weight="700" fill="#06B6D4" letter-spacing="1.2">CURRENTLY BUILDING</text>
+  <text x="62" y="50" class="sans" font-size="14.5" font-weight="500" fill="#E2E8F0">AI-Powered Apps, Fluid UI/UX Systems &amp; Progressive Web Apps</text>
+
+  
+  <rect x="656" y="20" width="164" height="32" rx="16" fill="#1E1B4B" stroke="#6366F1" stroke-width="1" />
+  <text x="738" y="40" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#A5B4FC">OPEN TO COLLAB</text>
+</svg>
