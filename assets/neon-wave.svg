@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1200 56" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A192F" stop-opacity="0" />
+      <stop offset="20%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="80%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#0A192F" stop-opacity="0" />
+    </linearGradient>
+    <filter id="neonGlow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .wave-fast { animation: slide 6s linear infinite; }
+      .wave-slow { animation: slide 10s linear infinite reverse; opacity: 0.45; }
+      @keyframes slide {
+        from { transform: translateX(0); }
+        to { transform: translateX(-1200px); }
+      }
+    </style>
+  </defs>
+
+  <g filter="url(#neonGlow)">
+    <path class="wave-slow" fill="none" stroke="url(#neonCyan)" stroke-width="2" d="M 0 28 Q 150 6 300 28 T 600 28 T 900 28 T 1200 28 T 1500 28 T 1800 28 T 2100 28 T 2400 28" />
+    <path class="wave-fast" fill="none" stroke="url(#neonCyan)" stroke-width="3" d="M 0 28 Q 150 50 300 28 T 600 28 T 900 28 T 1200 28 T 1500 28 T 1800 28 T 2100 28 T 2400 28" />
+  </g>
+</svg>

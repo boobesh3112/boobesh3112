@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1200 64" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A192F" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="gradWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .layer1 { animation: flow 7s linear infinite; }
+      .layer2 { animation: flow 11s linear infinite reverse; }
+      @keyframes flow {
+        from { transform: translateX(0); }
+        to { transform: translateX(-1200px); }
+      }
+    </style>
+  </defs>
+
+  <path class="layer2" fill="url(#gradWave1)" d="M 0 32 Q 150 8 300 32 T 600 32 T 900 32 T 1200 32 T 1500 32 T 1800 32 T 2100 32 T 2400 32 L 2400 64 L 0 64 Z" />
+  <path class="layer1" fill="url(#gradWave2)" d="M 0 38 Q 150 58 300 38 T 600 38 T 900 38 T 1200 38 T 1500 38 T 1800 38 T 2100 38 T 2400 38 L 2400 64 L 0 64 Z" />
+</svg>
