@@ -37,7 +37,14 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborations-6366F1?style=flat-square&logo=github&logoColor=white" alt="Open to Collaborations" />
 </p>
 
-<!-- 4. Self-Hosted Animated Neon Wave Divider -->
+<br />
+
+<!-- 4. Self-Hosted Animated Status Radar Banner -->
+<img width="92%" src="./assets/status-pulse.svg" alt="Currently Building Status Radar" />
+
+<br /><br />
+
+<!-- 5. Self-Hosted Animated Neon Wave Divider -->
 <img width="100%" src="./assets/neon-wave.svg" alt="Neon Wave Divider" />
 
 </div>
@@ -61,38 +68,50 @@
       </ul>
     </td>
     <td width="45%" align="center" valign="middle">
-      <!-- 5. Self-Hosted Animated Developer Terminal -->
+      <!-- 6. Self-Hosted Animated Developer Terminal -->
       <img width="100%" src="./assets/dev-terminal.svg" alt="Animated Developer Terminal" />
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <!-- 6. Self-Hosted Animated Gradient Wave Divider -->
+  <!-- 7. Self-Hosted Animated Gradient Wave Divider -->
   <img width="100%" src="./assets/gradient-wave.svg" alt="Gradient Wave Divider" />
 </div>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" align="absmiddle" /> Featured Work
 
-<!-- Swap placeholders below with your top pinned repositories -->
+<!-- 8. Self-Hosted 2x2 Animated Project Cards Grid -->
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🔹 <a href="https://github.com/boobesh3112">Project One</a></h4>
-      <p>One-line summary of the problem solved, architecture, or standout feature.</p>
-      <sub><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code></sub>
+    <td width="50%" align="center">
+      <a href="https://github.com/boobesh3112/pixora">
+        <img width="100%" src="./assets/project-card-1.svg" alt="Pixora Project Card" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h4>🔹 <a href="https://github.com/boobesh3112">Project Two</a></h4>
-      <p>One-line summary of the problem solved, architecture, or standout feature.</p>
-      <sub><code>Kotlin</code> · <code>Firebase</code> · <code>PWA</code> · <code>AI</code></sub>
+    <td width="50%" align="center">
+      <a href="https://github.com/boobesh3112/remora">
+        <img width="100%" src="./assets/project-card-2.svg" alt="REMORA Project Card" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/boobesh3112/sarvam-smart-pos">
+        <img width="100%" src="./assets/project-card-3.svg" alt="Sarvam Smart POS Project Card" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/boobesh3112/bsms">
+        <img width="100%" src="./assets/project-card-4.svg" alt="BSMS Project Card" />
+      </a>
     </td>
   </tr>
 </table>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Sparkles" width="30" height="30" align="absmiddle" /> Tech Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Sparkles" width="30" height="30" align="absmiddle" /> Tech Stack & Workflow
 
 <div align="center">
 
@@ -120,64 +139,4 @@
   <img src="https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square&logoColor=FFFFFF" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Plotly-0F172A?style=flat-square&logo=plotly&logoColor=3F4F75" alt="Plotly" />
   <img src="https://img.shields.io/badge/React_Router-0F172A?style=flat-square&logo=react-router&logoColor=CA4245" alt="React Router" />
-  <img src="https://img.shields.io/badge/OpenGL-0F172A?style=flat-square&logo=opengl&logoColor=5586A4" alt="OpenGL" />
-  <img src="https://img.shields.io/badge/Windows_Terminal-0F172A?style=flat-square&logo=windows-terminal&logoColor=FFFFFF" alt="Windows Terminal" />
-</p>
-
-</div>
-
-<br />
-
-<div align="center">
-
-<!-- 7. Capsule Render: Animated Pulse Section Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=pulse&color=0:0A192F,50:6366F1,100:06B6D4&height=115&text=GitHub%20Analytics&fontSize=30&fontColor=FFFFFF&animation=scaleIn" alt="GitHub Analytics Banner" />
-
-<br /><br />
-
-<!-- 8. Core Stats & Languages (Color-Matched) -->
-<p>
-  <img height="172em" src="https://github-readme-stats.shion.dev/api?username=boobesh3112&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&icon_color=6366F1&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="172em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=boobesh3112&layout=compact&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages" />
-</p>
-
-<!-- 9. Streak Stats -->
-<p>
-  <img src="https://streak-stats.demolab.com/?user=boobesh3112&background=0D1117&border=1E293B&ring=06B6D4&fire=6366F1&currStreakLabel=06B6D4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
-</p>
-
-<!-- 10. Animated Contribution Snake (Uncomment after setting up the snake workflow) -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-
-<!-- 11. Collapsible Deep Dive: Activity Graph, Trophies & Top Repos -->
-<details>
-  <summary>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" alt="Telescope" width="22" height="22" align="absmiddle" />
-    <strong> Expand Activity Graph, Trophies &amp; Top Contributed Repos</strong>
-  </summary>
-  <br />
-  <img width="95%" src="https://fabianocouto-activity-graph.vercel.app/graph?username=boobesh3112&bg_color=0D1117&color=94A3B8&line=6366F1&point=06B6D4&area=true&area_color=6366F1&hide_border=false" alt="Contribution Activity Graph" />
-  <br /><br />
-  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=boobesh3112&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
-  <br /><br />
-  <img src="https://github-contributor-stats.vercel.app/api?username=boobesh3112&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
-</details>
-
-<br />
-
-<!-- 12. Closing Note -->
-<p>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="26" height="26" align="absmiddle" />
-  <em> Thanks for visiting! Always excited to build something meaningful together.</em>
-</p>
-
-<!-- 13. Capsule Render: Animated Waving Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:0A192F&height=115&section=footer&text=Let's%20Build%20Something%20Impactful&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=66" alt="Footer Wave" />
-
-</div>
+  
