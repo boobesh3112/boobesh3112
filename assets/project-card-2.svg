@@ -1,0 +1,44 @@
+<svg viewBox="0 0 410 170" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="35%" stop-color="#06B6D4">
+        <animate attributeName="offset" values="0.15;0.55;0.15" dur="4.4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="70%" stop-color="#6366F1">
+        <animate attributeName="offset" values="0.45;0.85;0.45" dur="4.4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0A192F" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="408" height="168" rx="14" fill="#0D1117" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="20" y="1" width="370" height="3" rx="1.5" fill="url(#accent2)" />
+
+  <circle cx="28" cy="30" r="4" fill="#6366F1">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="40" y="34" class="mono" font-size="11" font-weight="600" fill="#A5B4FC">OFFLINE-FIRST</text>
+  <rect x="314" y="19" width="74" height="22" rx="11" fill="#161B22" stroke="#334155" stroke-width="1" />
+  <text x="351" y="34" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">ANDROID</text>
+
+  <text x="22" y="68" class="sans" font-size="18" font-weight="700" fill="#FFFFFF">REMORA</text>
+  <text x="22" y="92" class="sans" font-size="13" fill="#94A3B8">Offline-first Android life-management app built</text>
+  <text x="22" y="110" class="sans" font-size="13" fill="#94A3B8">with Material 3, Room persistence &amp; clean MVVM.</text>
+
+  <rect x="22" y="128" width="68" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+  <text x="56" y="144" text-anchor="middle" class="mono" font-size="11" fill="#A5B4FC">Kotlin</text>
+
+  <rect x="98" y="128" width="118" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+  <text x="157" y="144" text-anchor="middle" class="mono" font-size="11" fill="#67E8F9">Jetpack Compose</text>
+
+  <rect x="224" y="128" width="76" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+  <text x="262" y="144" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Room DB</text>
+
+  <rect x="308" y="128" width="60" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+  <text x="338" y="144" text-anchor="middle" class="mono" font-size="11" fill="#A5B4FC">MVVM</text>
+</svg>
