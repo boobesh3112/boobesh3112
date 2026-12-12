@@ -139,4 +139,99 @@
   <img src="https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square&logoColor=FFFFFF" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Plotly-0F172A?style=flat-square&logo=plotly&logoColor=3F4F75" alt="Plotly" />
   <img src="https://img.shields.io/badge/React_Router-0F172A?style=flat-square&logo=react-router&logoColor=CA4245" alt="React Router" />
-  
+  <img src="https://img.shields.io/badge/OpenGL-0F172A?style=flat-square&logo=opengl&logoColor=5586A4" alt="OpenGL" />
+  <img src="https://img.shields.io/badge/Windows_Terminal-0F172A?style=flat-square&logo=windows-terminal&logoColor=FFFFFF" alt="Windows Terminal" />
+</p>
+
+<br />
+
+<!-- 9. Self-Hosted Animated Engineering Focus Matrix -->
+<img width="92%" src="./assets/skill-focus.svg" alt="Engineering Focus Matrix" />
+
+</div>
+
+<br />
+
+<!-- 10. Native GitHub Mermaid Build Pipeline -->
+```mermaid
+%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#0F172A', 'primaryTextColor': '#E2E8F0', 'primaryBorderColor': '#6366F1', 'lineColor': '#06B6D4', 'secondaryColor': '#1E293B'}}}%%
+flowchart LR
+    A["🧠 Ideate & Prompt"] --> B["🎨 Design UI/UX"]
+    B --> C["⚛️ Build Full-Stack & AI"]
+    C --> D["🚀 Ship PWA & Cloud"]
+```
+
+<br />
+
+<div align="center">
+
+<!-- 11. Capsule Render: Animated Pulse Section Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=pulse&color=0:0A192F,50:6366F1,100:06B6D4&height=115&text=GitHub%20Analytics&fontSize=30&fontColor=FFFFFF&animation=scaleIn" alt="GitHub Analytics Banner" />
+
+<br /><br />
+
+<!-- 12. Core Stats & Languages (Color-Matched) -->
+<p>
+  <img height="172em" src="https://github-readme-stats.shion.dev/api?username=boobesh3112&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&icon_color=6366F1&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="172em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=boobesh3112&layout=compact&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages" />
+</p>
+
+<!-- 13. Streak Stats -->
+<p>
+  <img src="https://streak-stats.demolab.com/?user=boobesh3112&background=0D1117&border=1E293B&ring=06B6D4&fire=6366F1&currStreakLabel=06B6D4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+</p>
+
+<br />
+
+<!-- 14. Animated Profile Summary & Productive Time (IST) -->
+<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=boobesh3112&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0&icon_color=6366F1&chart_color=6366F1&animation=draw" alt="Profile Summary Details" />
+
+<br /><br />
+
+<p>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=boobesh3112&theme=tokyonight&timeZone=Asia/Kolkata&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0&chart_color=06B6D4&animation=load" alt="Productive Time (IST)" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=boobesh3112&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0&animation=load" alt="Most Commit Language" />
+</p>
+
+<br />
+
+<!-- 15. Animated Contribution Snake (Requires .github/workflows/snake.yml to run once) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+<br /><br />
+
+<!-- 16. 3D Isometric Contribution Cityscape (Requires .github/workflows/profile-3d.yml to run once) -->
+<img width="92%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D Isometric Contributions" />
+
+<br /><br />
+
+<!-- 17. Collapsible Deep Dive: Activity Graph, Trophies & Top Repos -->
+<details>
+  <summary>
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" alt="Telescope" width="22" height="22" align="absmiddle" />
+    <strong> Expand Activity Graph, Trophies &amp; Top Contributed Repos</strong>
+  </summary>
+  <br />
+  <img width="95%" src="https://fabianocouto-activity-graph.vercel.app/graph?username=boobesh3112&bg_color=0D1117&color=94A3B8&line=6366F1&point=06B6D4&area=true&area_color=6366F1&hide_border=false" alt="Contribution Activity Graph" />
+  <br /><br />
+  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=boobesh3112&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
+  <br /><br />
+  <img src="https://github-contributor-stats.vercel.app/api?username=boobesh3112&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+</details>
+
+<br />
+
+<!-- 18. Closing Note -->
+<p>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="26" height="26" align="absmiddle" />
+  <em> Thanks for visiting! Always excited to build something meaningful together.</em>
+</p>
+
+<!-- 19. Capsule Render: Animated Waving Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:0A192F&height=115&section=footer&text=Let's%20Build%20Something%20Impactful&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=66" alt="Footer Wave" />
+
+</div>
