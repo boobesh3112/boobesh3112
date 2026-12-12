@@ -147,13 +147,13 @@
 </p>
 
 <!-- 10. Animated Contribution Snake (Uncomment after setting up the snake workflow) -->
-<!--
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
 </picture>
--->
+
 
 <!-- 11. Collapsible Deep Dive: Activity Graph, Trophies & Top Repos -->
 <details>
