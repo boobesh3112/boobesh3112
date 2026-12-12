@@ -79,9 +79,29 @@
   <img width="100%" src="./assets/gradient-wave.svg" alt="Gradient Wave Divider" />
 </div>
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="30" height="30" align="absmiddle" /> Core Engineering Pillars
+
+<!-- 8. Custom SVG Illustrations Showcase -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img height="210" src="./assets/Isometric%20animation%20for%20UIUX%20design%20landing%20page..svg" alt="UI/UX Design & Mobile Apps" />
+      <h4>🎨 UI/UX, Web &amp; Mobile Craft</h4>
+      <p>Designing responsive, dark-mode interfaces, Progressive Web Apps, and native Android experiences using React, TypeScript, Vite, Tailwind CSS, and Kotlin.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img height="210" src="./assets/Cloud%20robotics%20abstract.svg" alt="AI, Cloud & Robotics" />
+      <h4>🤖 AI, Cloud &amp; Smart Hardware</h4>
+      <p>Engineering AI-assisted software, cloud-backed databases, and embedded IoT &amp; robotics prototypes powered by Python, TensorFlow.js, Supabase, and Arduino/ESP32.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" align="absmiddle" /> Featured Work
 
-<!-- 8. Self-Hosted 2x2 Animated Project Cards Grid -->
+<!-- 9. Self-Hosted 2x2 Animated Project Cards Grid -->
 <table>
   <tr>
     <td width="50%" align="center">
@@ -145,14 +165,14 @@
 
 <br />
 
-<!-- 9. Self-Hosted Animated Engineering Focus Matrix -->
+<!-- 10. Self-Hosted Animated Engineering Focus Matrix -->
 <img width="92%" src="./assets/skill-focus.svg" alt="Engineering Focus Matrix" />
 
 </div>
 
 <br />
 
-<!-- 10. Native GitHub Mermaid Build Pipeline -->
+<!-- 11. Native GitHub Mermaid Build Pipeline -->
 ```mermaid
 %%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#0F172A', 'primaryTextColor': '#E2E8F0', 'primaryBorderColor': '#6366F1', 'lineColor': '#06B6D4', 'secondaryColor': '#1E293B'}}}%%
 flowchart LR
@@ -165,25 +185,25 @@ flowchart LR
 
 <div align="center">
 
-<!-- 11. Capsule Render: Animated Pulse Section Banner -->
+<!-- 12. Capsule Render: Animated Pulse Section Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=pulse&color=0:0A192F,50:6366F1,100:06B6D4&height=115&text=GitHub%20Analytics&fontSize=30&fontColor=FFFFFF&animation=scaleIn" alt="GitHub Analytics Banner" />
 
 <br /><br />
 
-<!-- 12. Core Stats & Languages (Color-Matched) -->
+<!-- 13. Core Stats & Languages (Color-Matched) -->
 <p>
   <img height="172em" src="https://github-readme-stats.shion.dev/api?username=boobesh3112&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&icon_color=6366F1&text_color=E2E8F0" alt="GitHub Stats" />
   <img height="172em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=boobesh3112&layout=compact&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages" />
 </p>
 
-<!-- 13. Streak Stats -->
+<!-- 14. Streak Stats -->
 <p>
   <img src="https://streak-stats.demolab.com/?user=boobesh3112&background=0D1117&border=1E293B&ring=06B6D4&fire=6366F1&currStreakLabel=06B6D4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
 </p>
 
 <br />
 
-<!-- 14. Animated Profile Summary & Productive Time (IST) -->
+<!-- 15. Animated Profile Summary & Productive Time (IST) -->
 <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=boobesh3112&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=06B6D4&text_color=E2E8F0&icon_color=6366F1&chart_color=6366F1&animation=draw" alt="Profile Summary Details" />
 
 <br /><br />
@@ -195,7 +215,7 @@ flowchart LR
 
 <br />
 
-<!-- 15. Animated Contribution Snake (Requires .github/workflows/snake.yml to run once) -->
+<!-- 16. Animated Contribution Snake (Requires .github/workflows/snake.yml to run once) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boobesh3112/boobesh3112/output/github-contribution-grid-snake.svg" />
@@ -204,12 +224,12 @@ flowchart LR
 
 <br /><br />
 
-<!-- 16. 3D Isometric Contribution Cityscape (Requires .github/workflows/profile-3d.yml to run once) -->
+<!-- 17. 3D Isometric Contribution Cityscape -->
 <img width="92%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D Isometric Contributions" />
 
 <br /><br />
 
-<!-- 17. Collapsible Deep Dive: Activity Graph, Trophies & Top Repos -->
+<!-- 18. Collapsible Deep Dive: Activity Graph, Trophies & Top Repos -->
 <details>
   <summary>
     <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" alt="Telescope" width="22" height="22" align="absmiddle" />
@@ -223,15 +243,44 @@ flowchart LR
   <img src="https://github-contributor-stats.vercel.app/api?username=boobesh3112&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
 </details>
 
+</div>
+
 <br />
 
-<!-- 18. Closing Note -->
-<p>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="26" height="26" align="absmiddle" />
-  <em> Thanks for visiting! Always excited to build something meaningful together.</em>
-</p>
+---
 
-<!-- 19. Capsule Render: Animated Waving Footer -->
+<!-- 19. Closing Collaborate Card with Custom Mascot SVG -->
+<table>
+  <tr>
+    <td width="24%" align="center" valign="middle">
+      <img width="145" src="./assets/Headphone%20with%20blueberry%20cartoon.svg" alt="Say Hi Bot" />
+    </td>
+    <td width="76%" valign="middle">
+      <h3>
+        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="26" height="26" align="absmiddle" />
+        Let's Build Something Impactful Together
+      </h3>
+      <p>
+        Have an idea for an AI app, full-stack product, PWA, or open-source collaboration? Reach out anytime — I'm always tuned in and ready to ship.
+      </p>
+      <p>
+        <a href="mailto:boobesh35@gmail.com">
+          <img src="https://img.shields.io/badge/Say_Hello-06B6D4?style=for-the-badge&logo=gmail&logoColor=0A192F" alt="Email Me" />
+        </a>
+        <a href="https://linkedin.com/in/boobesh-j-a904b6380">
+          <img src="https://img.shields.io/badge/Connect_on_LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+        <a href="https://linktr.ee/boobesh">
+          <img src="https://img.shields.io/badge/All_Links-0F172A?style=for-the-badge&logo=linktree&logoColor=43E55E" alt="Linktree" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+<!-- 20. Capsule Render: Animated Waving Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:0A192F&height=115&section=footer&text=Let's%20Build%20Something%20Impactful&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=66" alt="Footer Wave" />
 
 </div>
