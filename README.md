@@ -37,8 +37,13 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborations-6366F1?style=flat-square&logo=github&logoColor=white" alt="Open to Collaborations" />
 </p>
 
-<!-- 4. Waveify: Animated Neon Wave Divider -->
-<img width="100%" src="https://waveify.up.railway.app/api/wave/neon?color=%2306B6D4&height=65&width=900" alt="Neon Wave Divider" />
+<!-- Neon / Cyan Wave Divider -->
+<img width="100%" src="https://waveify.onrender.com/api/wave?color=%2306B6D4&height=65&width=1200&speed=4&amplitude=20&frequency=2" alt="Cyan Wave Divider" />
+
+<!-- Indigo Wave Divider -->
+<img width="100%" src="https://waveify.onrender.com/api/wave?color=%236366F1&height=65&width=1200&speed=3&amplitude=22&frequency=2" alt="Indigo Wave Divider" />
+
+
 
 </div>
 
